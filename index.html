@@ -206,6 +206,83 @@
       gap: 18px;
     }
 
+    h3 a,
+    h3 a:visited {
+      color: inherit;
+    }
+
+    #projects .where {
+      margin-bottom: 10px;
+    }
+
+    .li-line {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .li-mark {
+      flex: none;
+      line-height: 0;
+    }
+
+    .li-mark svg {
+      width: 34px;
+      height: 34px;
+      border-radius: 4px;
+      background: var(--white);
+      display: block;
+    }
+
+    .badges {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 22px 14px;
+      margin: 18px 0 6px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .badges li {
+      text-align: center;
+      padding: 0;
+    }
+
+    .badges li::before {
+      content: none;
+    }
+
+    .badge {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .badge img {
+      width: 72px;
+      height: 72px;
+      display: block;
+    }
+
+    .badge svg {
+      width: 72px;
+      height: 72px;
+      filter: drop-shadow(0 0 6px var(--rebecca-purple));
+      stroke: var(--aquamarine);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .badge-name {
+      color: var(--white);
+      margin: 0;
+    }
+
     .panel {
       padding: 18px 20px;
       border: solid .5px;
@@ -363,6 +440,19 @@
         break-inside: avoid;
       }
 
+      .badge svg {
+        stroke: #663399;
+        filter: none;
+      }
+
+      .badge-name {
+        color: #000;
+      }
+
+      #assessments {
+        break-inside: avoid;
+      }
+
       .fold {
         display: block;
         border: none;
@@ -390,6 +480,7 @@
       <nav>
         <a class="pill" href="#welcome">Welcome</a>
         <a class="pill" href="#skills">Skills</a>
+        <a class="pill" href="#projects">Projects</a>
         <a class="pill" href="#experience">Experience</a>
         <a class="pill" href="#education">Education</a>
         <a class="pill" href="#contact">Contact</a>
@@ -459,7 +550,6 @@
             <li>BI reporting: Excel dashboards, pivot tables/charts, Power BI, Visio</li>
             <li>Project management: Agile, QA, testing, Azure DevOps</li>
             <li>Helpdesk: Exodus, Oracle, Spiceworks</li>
-            <li>LinkedIn Skill Assessments passed: SEO, Excel, Word, PowerPoint, Outlook</li>
           </ul>
         </div>
         <div class="panel">
@@ -477,12 +567,61 @@
       </div>
     </section>
 
+    <section id="assessments">
+      <h2>LinkedIn Skill Assessments</h2>
+      <p class="li-line"><a class="li-mark" href="https://www.linkedin.com/in/SwanMoon" target="_blank" rel="noopener"
+          aria-label="LinkedIn profile"><svg viewBox="0 0 34 34" aria-hidden="true"><path fill="#0a66c2"
+              d="M34 2.5v29a2.5 2.5 0 0 1-2.5 2.5h-29A2.5 2.5 0 0 1 0 31.5v-29A2.5 2.5 0 0 1 2.5 0h29A2.5 2.5 0 0 1 34 2.5M10 13H5v16h5zm.45-5.5a2.88 2.88 0 0 0-2.86-2.9H7.5a2.9 2.9 0 0 0 0 5.8 2.88 2.88 0 0 0 2.95-2.81zM29 19.28c0-4.81-3.06-6.68-6.1-6.68a5.7 5.7 0 0 0-5.06 2.58h-.14V13H13v16h5v-8.51a3.32 3.32 0 0 1 3-3.58h.19c1.59 0 2.77 1 2.77 3.52V29h5z" /></svg></a>
+        <span>Passed LinkedIn Skill Assessment verified skills:</span></p>
+      <ul class="badges">
+        <li>
+          <div class="badge"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><ellipse cx="24" cy="24" rx="7.500" ry="17"/><path d="M7 24h34M9.500 15.500h29M9.500 32.500h29"/></svg></div>
+          <p class="badge-name">Search Engine Optimization (SEO)</p>
+        </li>
+        <li>
+          <div class="badge"><img src="assets/ms-excel.png" alt=""></div>
+          <p class="badge-name">Microsoft Excel</p>
+        </li>
+        <li>
+          <div class="badge"><img src="assets/ms-word.png" alt=""></div>
+          <p class="badge-name">Microsoft Word</p>
+        </li>
+        <li>
+          <div class="badge"><img src="assets/ms-powerpoint.png" alt=""></div>
+          <p class="badge-name">Microsoft PowerPoint</p>
+        </li>
+        <li>
+          <div class="badge"><img src="assets/ms-outlook.png" alt=""></div>
+          <p class="badge-name">Microsoft Outlook</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects I've Built</h2>
+      <div class="panel">
+        <h3><a href="https://degenzdojo.com" target="_blank" rel="noopener">DegenZDojo</a></h3>
+        <p class="where">A marketing division of JAISHOSTUDIOS, LLC, a service-connected disabled veteran owned music
+          publishing company</p>
+        <p>A live content marketing &amp; new player acquisition service built on streaming-driven traffic, affiliate partnerships &amp; verified
+          referrals.</p>
+        <ul>
+          <li>60 page URLs across four languages: English, Portuguese, German &amp; Japanese</li>
+          <li>Hand-authored HTML &amp; CSS with no framework or build step, deployed on Vercel</li>
+          <li>Live partner leaderboards that refresh automatically, with monthly archives</li>
+          <li>SEO foundation: clean URL scheme, XML &amp; human site maps, canonical tags &amp; search engine
+            index pings</li>
+          <li>Analytics &amp; ad pixel tracking for campaign reporting</li>
+        </ul>
+      </div>
+    </section>
+
     <section id="experience">
       <h2>Experience</h2>
 
       <div class="job">
         <h3>Administrator</h3>
-        <p class="where">JAISHOSTUDIOS LLC (Freelance)</p>
+        <p class="where">JAISHOSTUDIOS LLC</p>
         <p class="meta">Dec 2025<span class="dash">–</span>Present<span class="dash">–</span>Remote, United States</p>
         <p>Group administrator for a social media network web-based chat platform. Administrator &amp; affiliate
           manager for various B2B marketing sponsors.</p>
@@ -682,8 +821,14 @@
             alt="LinkedIn"></a>
         <a href="https://www.facebook.com/swan.moon/" target="_blank" rel="noopener"><img src="assets/fb.svg"
             alt="Facebook"></a>
-        <a href="https://www.quora.com/swanieprincess" target="_blank" rel="noopener"><img src="assets/quora.svg"
+        <a href="https://www.quora.com/profile/Swan-Moon" target="_blank" rel="noopener"><img src="assets/quora.svg"
             alt="Quora"></a>
+        <a href="https://www.instagram.com/swanieprincess/" target="_blank" rel="noopener"><img
+            src="assets/instagram.svg" alt="Instagram"></a>
+        <a href="https://x.com/swanieprincess" target="_blank" rel="noopener"><img src="assets/x.svg"
+            alt="X"></a>
+        <a href="https://www.pinterest.com/swanieprincess/" target="_blank" rel="noopener"><img
+            src="assets/pinterest.svg" alt="Pinterest"></a>
         <a href="https://vero.co/swanieprincess" target="_blank" rel="noopener"><img src="assets/vero.svg"
             alt="Vero"></a>
         <a href="https://www.youtube.com/c/SwanMoon" target="_blank" rel="noopener"><img src="assets/youtube.svg"
