@@ -32,7 +32,7 @@ Quick reference:
 
 ## Repo layout
 
-- `Digital Resume.html` — the site (single page, self-contained CSS/JS)
+- `index.html` — the site (single page, self-contained CSS/JS)
 - `assets/` — SVG logo, favicon, and social icons styled to the theme
 - `theme/` — Neon Swan theme spec and preview/reference sheet
 
