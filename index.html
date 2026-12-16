@@ -206,6 +206,25 @@
       gap: 18px;
     }
 
+    .li-line {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .li-mark {
+      flex: none;
+      line-height: 0;
+    }
+
+    .li-mark svg {
+      width: 34px;
+      height: 34px;
+      border-radius: 4px;
+      background: var(--white);
+      display: block;
+    }
+
     .badges {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
@@ -540,8 +559,11 @@
 
     <section id="assessments">
       <h2>LinkedIn Skill Assessments</h2>
-      <p>I passed the LinkedIn Skill Assessment for each of the skills below, as shown on my
-        <a href="https://www.linkedin.com/in/SwanMoon" target="_blank" rel="noopener">LinkedIn profile</a>.</p>
+      <p class="li-line"><a class="li-mark" href="https://www.linkedin.com/in/SwanMoon" target="_blank" rel="noopener"
+          aria-label="LinkedIn profile"><svg viewBox="0 0 34 34" aria-hidden="true"><path fill="#0a66c2"
+              d="M34 2.5v29a2.5 2.5 0 0 1-2.5 2.5h-29A2.5 2.5 0 0 1 0 31.5v-29A2.5 2.5 0 0 1 2.5 0h29A2.5 2.5 0 0 1 34 2.5M10 13H5v16h5zm.45-5.5a2.88 2.88 0 0 0-2.86-2.9H7.5a2.9 2.9 0 0 0 0 5.8 2.88 2.88 0 0 0 2.95-2.81zM29 19.28c0-4.81-3.06-6.68-6.1-6.68a5.7 5.7 0 0 0-5.06 2.58h-.14V13H13v16h5v-8.51a3.32 3.32 0 0 1 3-3.58h.19c1.59 0 2.77 1 2.77 3.52V29h5z" /></svg></a>
+        <span>I passed the LinkedIn Skill Assessment for each of the skills below, as shown on my
+          <a href="https://www.linkedin.com/in/SwanMoon" target="_blank" rel="noopener">LinkedIn profile</a>.</span></p>
       <ul class="badges">
         <li>
           <div class="badge"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><ellipse cx="24" cy="24" rx="7.500" ry="17"/><path d="M7 24h34M9.500 15.500h29M9.500 32.500h29"/></svg></div>
