@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="title" content="Swan Moon | @SwaniePrincess | Digital Resume">
+  <meta name="author" content="Swan Moon">
+  <meta name="description"
+    content="Swan Moon, IT professional with international work experience and a focus in B2C & B2B product management, business analysis, digital marketing, SEO & ecommerce.">
+  <meta name="keywords" content="SwaniePrincess, Swan Moon, Resume, Product Management, Business Analyst, SEO, Ecommerce">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Swan Moon @SwaniePrincess</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&family=Sacramento&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="assets/greyswan.svg" type="image/svg+xml">
+
+  <style>
+    /* Neon Swan theme — see theme/neon-swan.md */
+    :root {
+      --black: #000000;
+      --aquamarine: #7FFFD4;
+      --rebecca-purple: #663399;
+      --light-sea-green: #20B2AA;
+      --light-gray: #D3D3D3;
+      --white: #FFFFFF;
+      --magenta: #FF00FF;
+      --dodger-blue: #1E90FF;
+      --glow-box: 3px 3px 20px var(--rebecca-purple), 5px 5px 20px var(--aquamarine);
+      --glow-heading: 3px 3px 5px var(--rebecca-purple), 3.5px 3.5px 5px var(--aquamarine);
+      --glow-soft: 2px 2px 2px var(--light-sea-green);
+      --glow-icon: 0 0 14px var(--rebecca-purple);
+      --font-script: 'Sacramento', cursive;
+      --font-body: 'Poppins', 'Century Gothic', 'URW Gothic L', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--light-gray);
+      font-family: var(--font-body);
+      font-weight: 300;
+      line-height: 1.7;
+      padding: 48px 16px 64px;
+    }
+
+    .frame {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 36px 48px;
+      border: solid .5px;
+      border-color: var(--rebecca-purple) var(--aquamarine) var(--aquamarine) var(--rebecca-purple);
+      box-shadow: var(--glow-box);
+    }
+
+    /* ---------- header ---------- */
+    header {
+      text-align: center;
+    }
+
+    .logo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      box-shadow: var(--glow-icon);
+    }
+
+    h1,
+    h2 {
+      font-family: var(--font-script);
+      font-weight: 400;
+      color: var(--aquamarine);
+      text-shadow: var(--glow-heading);
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: 4em;
+      margin-top: 18px;
+    }
+
+    h2 {
+      font-size: 2.5em;
+      margin: 44px 0 14px;
+    }
+
+    .eyebrow {
+      color: var(--dodger-blue);
+      font-size: .75em;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      margin: 6px 0 22px;
+    }
+
+    .eyebrow .dot {
+      color: var(--magenta);
+      margin: 0 .35em;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--black);
+      color: var(--white);
+      font: inherit;
+      font-size: .9em;
+      text-decoration: none;
+      padding: 8px 22px;
+      border: 1.5px solid var(--rebecca-purple);
+      border-radius: 50px;
+      cursor: pointer;
+      transition: box-shadow .4s;
+    }
+
+    .pill:hover,
+    .pill:focus-visible {
+      box-shadow: var(--glow-box);
+      outline: none;
+    }
+
+    /* ---------- body copy ---------- */
+    p {
+      font-size: 1em;
+      margin-bottom: 10px;
+    }
+
+    a {
+      color: var(--dodger-blue);
+    }
+
+    a:visited {
+      color: var(--magenta);
+    }
+
+    a:hover {
+      color: var(--light-sea-green);
+    }
+
+    a.pill,
+    a.pill:visited,
+    a.pill:hover {
+      color: var(--white);
+    }
+
+    .callout {
+      color: var(--rebecca-purple);
+      font-style: italic;
+      text-shadow: 1px 1px var(--aquamarine);
+      margin: 14px 0;
+    }
+
+    hr {
+      border: none;
+      border-top: solid .5px var(--rebecca-purple);
+      box-shadow: var(--glow-box);
+      margin: 44px 0 0;
+    }
+
+    /* ---------- accordion (what I do) ---------- */
+    .accordion {
+      display: block;
+      width: 100%;
+      text-align: left;
+      margin-top: 14px;
+      padding: 12px 26px;
+      font-size: 1.05em;
+      color: var(--aquamarine);
+      text-shadow: var(--glow-soft);
+    }
+
+    .accordion.active {
+      box-shadow: var(--glow-box);
+    }
+
+    .fold {
+      display: none;
+      margin: 16px 6px 6px;
+    }
+
+    .fold.open {
+      display: block;
+    }
+
+    /* ---------- skills ---------- */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .panel {
+      padding: 18px 20px;
+      border: solid .5px;
+      border-color: var(--rebecca-purple) var(--aquamarine) var(--aquamarine) var(--rebecca-purple);
+    }
+
+    h3 {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 1.15em;
+      color: var(--aquamarine);
+      text-shadow: var(--glow-soft);
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 8px;
+    }
+
+    li {
+      position: relative;
+      padding-left: 18px;
+      font-size: .95em;
+      margin-bottom: 4px;
+    }
+
+    li::before {
+      content: "•";
+      color: var(--magenta);
+      position: absolute;
+      left: 0;
+    }
+
+    /* ---------- experience ---------- */
+    .job {
+      padding: 20px 0;
+      border-bottom: solid .5px var(--rebecca-purple);
+    }
+
+    .job:last-child {
+      border-bottom: none;
+    }
+
+    .where {
+      color: var(--white);
+      margin-bottom: 0;
+    }
+
+    #education h3 {
+      margin-top: 22px;
+    }
+
+    .roles {
+      color: var(--light-gray);
+      font-style: italic;
+      font-size: .9em;
+      margin: 0 0 8px;
+    }
+
+    .meta {
+      color: var(--dodger-blue);
+      font-size: .78em;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      margin: 2px 0 8px;
+    }
+
+    .meta .dash {
+      margin: 0 .5em;
+    }
+
+    /* ---------- contact ---------- */
+    .social {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 22px;
+      margin-top: 26px;
+    }
+
+    .social img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      box-shadow: var(--glow-icon);
+      display: block;
+      transition: box-shadow .4s;
+    }
+
+    .social a:hover img {
+      box-shadow: var(--glow-box);
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .frame {
+        padding: 28px 18px 36px;
+      }
+
+      h1 {
+        font-size: 3em;
+      }
+
+      h2 {
+        font-size: 2.1em;
+      }
+    }
+
+    /* Print / save as PDF: ink-friendly, no glows */
+    @media print {
+      body {
+        background: #fff;
+        color: #222;
+        padding: 0;
+      }
+
+      .frame {
+        border: none;
+        box-shadow: none;
+        max-width: none;
+        padding: 0;
+      }
+
+      h1,
+      h2,
+      h3 {
+        color: #663399;
+        text-shadow: none;
+      }
+
+      .where {
+        color: #000;
+      }
+
+      .callout {
+        text-shadow: none;
+      }
+
+      nav,
+      hr,
+      .social {
+        display: none;
+      }
+
+      .logo {
+        width: 80px;
+        height: 80px;
+        box-shadow: none;
+      }
+
+      .job {
+        break-inside: avoid;
+      }
+
+      .fold {
+        display: block;
+        border: none;
+        padding: 0;
+      }
+
+      .accordion {
+        border: none;
+        padding: 0;
+        color: #663399;
+        text-shadow: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="frame">
+
+    <header>
+      <img class="logo" src="assets/greyswan.svg" alt="Swan Moon logo">
+      <h1>Swan Moon</h1>
+      <p class="eyebrow">Product Management<span class="dot">·</span>Business Analysis<span
+          class="dot">·</span>Digital Marketing</p>
+      <nav>
+        <a class="pill" href="#welcome">Welcome</a>
+        <a class="pill" href="#skills">Skills</a>
+        <a class="pill" href="#experience">Experience</a>
+        <a class="pill" href="#education">Education</a>
+        <a class="pill" href="#contact">Contact</a>
+        <button class="pill" type="button" onclick="window.print()">Print / Save PDF</button>
+      </nav>
+    </header>
+
+    <section id="welcome">
+      <h2>Welcome!</h2>
+      <p>Thank you for visiting my digital presentation or online resume. I've assembled some of the projects I've
+        worked on so anyone can learn more about me &amp; find out what really drives me.</p>
+      <p>IT professional with international work experience &amp; focus in B2C &amp; B2B product management, bringing
+        value through a diverse background &amp; strong analytical skill set.</p>
+      <p class="callout">“With the heart, dedication &amp; acumen of a business owner, my comprehensive attention to
+        detail provides a pragmatic approach that always upholds keeping the company mission in mind before making
+        any decision. Willingness to continuously progress as we all run towards the elusive idea of being &amp;
+        staying the best.”</p>
+
+      <button class="pill accordion" type="button" aria-expanded="false">Digital Marketing</button>
+      <div class="fold panel">
+        <h3>Creating Captivating Content</h3>
+        <p class="callout">“Content is King.” - Bill Gates</p>
+        <p>Content is so essential to individualize your brand &amp; set your product or service above the
+          competitors. I love to build a brand from the ground up. I always try to engage with original diverse
+          content that demonstrates functional purpose &amp; solves a need. I am a white hat SEO strategist from my
+          approach to prioritization of work. Page authority does not happen overnight &amp; it especially doesn't if
+          you don't have an xml site map to crawl. From social media networking to website metadata, if you aren't
+          where you want to be in your respective industry... I can definitely get you closer to it. If you would
+          like to promote your business, feel free to reach out!</p>
+      </div>
+
+      <button class="pill accordion" type="button" aria-expanded="false">Social Media</button>
+      <div class="fold panel">
+        <h3>Engagement ~ Following ~ Networking</h3>
+        <p>Social Media Marketing is overwhelming with dozens of different ways to reach people, forgetting to
+          routinely post or leave a like happens to everyone. Each platform is unique to its user base with
+          preferences specifically catered to each group. Even if you don't post selfies or stay up to date with
+          your neighbor's status feeds, doesn't mean you can't build a brand online. Start small, build a foundation
+          of followers &amp; then watch your business digital presence evolve. Repeat business &amp; brand loyalty is
+          gained through an emotional connection to the service or product you provide &amp; engagement allows people
+          to see the true nature of your business. SMM is definitely key to customer acquisition &amp; increased
+          reach through word of mouth. Make sure you check me out down below &amp; follow me on any of the platforms
+          you are already utilizing! Subscriptions, follows &amp; likes much appreciated!</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="panel">
+          <h3>Product &amp; Ecommerce</h3>
+          <ul>
+            <li>Product development: storyboarding, launch</li>
+            <li>Ecommerce: Magento, VevoCart, WordPress, Blogger</li>
+            <li>Content management systems</li>
+            <li>Competitive market research</li>
+            <li>User experience optimization</li>
+            <li>Strategic planning</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Systems &amp; Data</h3>
+          <ul>
+            <li>MS Office 365 enterprise admin, AD, MS Exchange, Azure</li>
+            <li>Programming: HTML5, CSS, VBA, SQL</li>
+            <li>Data analysis: MySQL, SQL Server, SSRS</li>
+            <li>BI reporting: Excel dashboards, pivot tables/charts, Power BI, Visio</li>
+            <li>Project management: Agile, QA, testing, Azure DevOps</li>
+            <li>Helpdesk: Exodus, Oracle, Spiceworks</li>
+            <li>LinkedIn Skill Assessments passed: SEO, Excel, Word, PowerPoint, Outlook</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Marketing &amp; Operations</h3>
+          <ul>
+            <li>Digital marketing, social media management, SEO</li>
+            <li>Funnel building, lead generation, email campaigns &amp; CRM</li>
+            <li>Design tools: Adobe, Corel, Inkscape</li>
+            <li>On-boarding, training &amp; event planning</li>
+            <li>Vendor &amp; contract management</li>
+            <li>Pricing, AP/AR, P&amp;L &amp; job costing</li>
+            <li>Customer service: sales, objection handling &amp; issue resolution</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="job">
+        <h3>Administrator</h3>
+        <p class="where">JAISHOSTUDIOS LLC (Freelance)</p>
+        <p class="meta">Dec 2025<span class="dash">–</span>Present<span class="dash">–</span>Remote, United States</p>
+        <p>Group administrator for a social media network web-based chat platform. Administrator &amp; affiliate
+          manager for various B2B marketing sponsors.</p>
+      </div>
+
+      <div class="job">
+        <h3>Small Business Consultant</h3>
+        <p class="where">Independent consultant &amp; interim manager (Freelance)</p>
+        <p class="meta">Sep 2007<span class="dash">–</span>Present<span class="dash">–</span>Jacksonville, FL (Hybrid)</p>
+        <p>Private client digital marketing consultant for small business owners, Realtors &amp; contractors:
+          funnel building, lead generation, SEO, social network management &amp; brand building, creating original
+          captivating content that brings customers directly to the business.</p>
+        <ul>
+          <li>Implement SEO strategy, increase engagement, promote sales incentives &amp; increase market reach</li>
+          <li>Monitor social media &amp; online sources for industry trends, with in-depth competitive analysis</li>
+          <li>Analyze which industry applications would maximize return on ad investment</li>
+          <li>Set up or review accounts &amp; profiles to unify brand perception across all mediums</li>
+          <li>Write product descriptions, category pages, landing pages &amp; advertising, including any web
+            development necessary</li>
+          <li>Manage blog editorial &amp; routine posts to keep the existing following engaged</li>
+          <li>Structure online promotional incentives, coupon code tracking &amp; email campaigns through a CRM</li>
+          <li>Automate tasks by scheduling posts to maximize engagement across platforms</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Disaster Recovery Specialist II</h3>
+        <p class="where">U.S. Small Business Administration, ODA CSC</p>
+        <p class="meta">Aug 2020<span class="dash">–</span>Aug 2021<span class="dash">–</span>Jacksonville, FL</p>
+        <p>GS-9 federal civilian contract role providing tier II call center customer support for federal EIDL
+          lending.</p>
+      </div>
+
+      <div class="job">
+        <h3>Enumerator</h3>
+        <p class="where">U.S. Census Bureau</p>
+        <p class="meta">Aug 2020<span class="dash">–</span>Sep 2020<span class="dash">–</span>Jacksonville, FL</p>
+        <p>Field interviewer for non-response &amp; follow-up Census 2020 respondents.</p>
+      </div>
+
+      <div class="job">
+        <h3>Business Operations Analyst, Information Technology</h3>
+        <p class="where"><a href="https://www.watsonrealtycorp.com/" target="_blank" rel="noopener">Watson Realty Corp. REALTORS</a></p>
+        <p class="meta">Jul 2018<span class="dash">–</span>Jan 2020<span class="dash">–</span>Jacksonville, FL</p>
+        <p class="roles">Business Process Analyst, Training &amp; Development (Jul 2018 – Dec 2018), then Business
+          Operations Analyst, Information Technology (Dec 2018 – Jan 2020)</p>
+        <p>Microsoft 365 enterprise administrator. Assessed functional requirements through interdepartmental
+          interviews, oversaw systems compatibility and connectivity, analyzed end-user needs and presented to key
+          stakeholders for risk assessment.</p>
+        <ul>
+          <li>Improved reporting methods and increased the data tracked from newly implemented innovations</li>
+          <li>Created shortcuts, automation tasks and macros to eliminate labor hours</li>
+          <li>Organized existing data for executive review and updated timelines and objectives for developers</li>
+          <li>Azure DevOps project manager, on-boarding process SME, forms manager and BI reporting</li>
+          <li>MLS EDI license management, vendor relations and sales operations support</li>
+          <li>Managed MLS data delivery licenses &amp; 3rd party vendor integrations for SSO</li>
+          <li>Vendor &amp; payables management: negotiated contracts, improved operations through cost savings</li>
+          <li>SQL analysis reviewing listing, transactional &amp; revenue data, with automated pivot reports from
+            multiple data sources</li>
+          <li>Helpdesk escalated issue resolution support</li>
+          <li>Created training materials and supported multi-location system innovation</li>
+          <li>Restructured the entire on-boarding process to implement application improvements, software
+            innovation &amp; digital sourcing</li>
+          <li>Business intelligence analysis incorporating industry-specific KPIs measuring market reach &amp; key
+            competitors</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Brand Manager, Product Development Business Line</h3>
+        <p class="where"><a href="https://www.hcbrands.com/" target="_blank" rel="noopener">HC Brands</a></p>
+        <p class="meta">Apr 2016<span class="dash">–</span>Jul 2018<span class="dash">–</span>Jacksonville, FL</p>
+        <p class="roles">Information Technology Business Analyst (Apr 2016 – Sep 2017), Marketing Business Analyst
+          (Sep 2017 – Mar 2018), then Brand Manager, Product Development Business Line (Mar 2018 – Jul 2018)</p>
+        <p>SuperAdmin responsible for a product catalog of thousands within the Magento ecommerce platform across 5
+          major brand and website verticals.</p>
+        <ul>
+          <li>Kept the production workflow cohesive and resolved order issues</li>
+          <li>Agile QA and software testing project manager and technical liaison between departments and business
+            objectives</li>
+          <li>Product management team lead building product configurations to support production changes</li>
+          <li>Data analysis using SQL, competitive market research, SEO and user experience optimization</li>
+          <li>Bring-to-market new product assessment, training and special projects</li>
+          <li>Created a full testing program for site functionality</li>
+          <li>Lead market analyst &amp; product manager for a team of Magento store/site administrators; owned
+            categories outperformed in sales, KPIs, CTRs &amp; customer conversions</li>
+          <li>Lead QA tester for the Agile software development team supporting web operations</li>
+          <li>Created &amp; implemented updated standard operating procedures, manuals &amp; guides</li>
+          <li>Oversaw new &amp; existing product copy, imagery, placement &amp; other collateral</li>
+          <li>Orchestrated the product launch of 904custom.com to expand market share &amp; increase revenue by
+            $250,000</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Corporate Trainer, Marketing &amp; Sales</h3>
+        <p class="where">Horizon Innovations, Inc.</p>
+        <p class="meta">May 2013<span class="dash">–</span>Nov 2013<span class="dash">–</span>Jacksonville, FL</p>
+        <p>Direct marketing sales for Fortune 500 companies and new customer acquisition for the AT&amp;T U-verse residential campaign: sales, brand
+          development, account management, objection handling, training leadership and team development.</p>
+      </div>
+
+      <div class="job">
+        <h3>Licensing Admin</h3>
+        <p class="where">WE Insure Group</p>
+        <p class="meta">Feb 2013<span class="dash">–</span>May 2013<span class="dash">–</span>Jacksonville, FL</p>
+        <p>Franchise agency on-boarding administrator for an insurance corporation: auditing for compliance and
+          trademark adherence, license management, assigning carrier appointments, corporate social media engagement
+          analysis and administration of an industry-specific contract management system.</p>
+      </div>
+
+      <div class="job">
+        <h3>Business Development Director</h3>
+        <p class="where">The Right 2 Work Corporation</p>
+        <p class="meta">Apr 2012<span class="dash">–</span>Jan 2013<span class="dash">–</span>Jacksonville, FL</p>
+        <p>Promoted from Trusted Hand Service to its affiliate non-profit government contractor. Performed contract
+          management with the DoD and FAA and prospected new opportunity bids through FedBizOpps.</p>
+        <ul>
+          <li>Oversaw the contract management department of a U.S. AbilityOne commissioned non-profit: proposal
+            writing &amp; bidding, compliance &amp; claims management</li>
+          <li>Personally responsible for certifying the entire organization under the ISSA Cleaning Industry
+            Management Standard (CIMS) for Green Buildings</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Comptroller Assistant / HR Coordinator</h3>
+        <p class="where">Trusted Hand Service Inc.</p>
+        <p class="meta">Sep 2011<span class="dash">–</span>Apr 2012<span class="dash">–</span>Jacksonville, FL</p>
+        <p>Direct support to the comptroller of a federal contractor with multiple site locations: financial analysis
+          through job costing, management of the HQ accounting department, payroll / AP / AR support and all
+          workers' compensation &amp; unemployment claims, bank reconciliations and event planning.</p>
+      </div>
+
+      <div class="job">
+        <h3>ESL Instructor</h3>
+        <p class="where">CDL</p>
+        <p class="meta">Feb 2008<span class="dash">–</span>Jun 2011<span class="dash">–</span>Busan, South Korea</p>
+        <p>English as a Second Language instructor to Korean nationals at an advanced private foreign language
+          academy. Annual contract successfully completed, with the extension option taken.</p>
+      </div>
+
+      <div class="job">
+        <h3>Consultant II</h3>
+        <p class="where">University of Florida IT Helpdesk</p>
+        <p class="meta">Jun 2004<span class="dash">–</span>Aug 2005<span class="dash">–</span>Gainesville, FL</p>
+        <p>Call center and in-person helpdesk support using the Exodus (Oracle) IT ticket system during enrollment.</p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <h3>Bachelor of Arts in Economics</h3>
+      <p class="where"><a href="http://www.ufl.edu/" target="_blank" rel="noopener">University of Florida</a></p>
+      <p class="meta">2003<span class="dash">–</span>2007<span class="dash">–</span>Gainesville, FL</p>
+      <ul>
+        <li>Member of National Scholars Honor Society</li>
+        <li>Received Florida Bright Futures Scholarship during entire enrollment</li>
+        <li>Worked part time, 15-25 hrs/wk, at the UF IT Computing Helpdesk as Consultant II during enrollment</li>
+      </ul>
+
+      <h3>Transfer Semester, Managerial Accounting</h3>
+      <p class="where">University of North Florida</p>
+      <p class="meta">2006<span class="dash">–</span>Jacksonville, FL</p>
+
+      <h3>Korean Studies, Foreign Language</h3>
+      <p class="where">Kyungpook National University</p>
+      <p class="meta">2003<span class="dash">–</span>2004<span class="dash">–</span>Daegu, South Korea</p>
+
+      <h3>College Preparatory High School Diploma</h3>
+      <p class="where">Episcopal School of Jacksonville</p>
+      <p class="meta">1997<span class="dash">–</span>2003<span class="dash">–</span>Jacksonville, FL</p>
+      <ul>
+        <li>International Thespian Society</li>
+        <li>Alumni feature in the Episcopal magazine, summer 2019</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="contact" class="center">
+      <h2>Contact Me</h2>
+      <p>If you would like to meet or for additional information on services or potential projects that could
+        benefit your business, then let's talk! Virtual teleconference appointments &amp; phone consultations are
+        available, &amp; it is always great to get to know someone in person, so live meetings are an option once
+        we've completed an initial assessment of project scope.</p>
+      <p>If you would like me to contact you at a preferred time or date, feel free to include some details via
+        email.</p>
+      <p>Thank you so much for your interest, can't wait to assist in your journey to achieving what you envision
+        for your business moving forward.</p>
+      <p style="margin-top: 18px;"><a class="pill" href="mailto:swanmoon@gmail.com">Email me</a></p>
+
+      <h2>Follow me on Social Media!</h2>
+
+      <div class="social">
+        <a href="https://www.linkedin.com/in/SwanMoon" target="_blank" rel="noopener"><img src="assets/linkedin.svg"
+            alt="LinkedIn"></a>
+        <a href="https://www.facebook.com/swan.moon/" target="_blank" rel="noopener"><img src="assets/fb.svg"
+            alt="Facebook"></a>
+        <a href="https://www.quora.com/swanieprincess" target="_blank" rel="noopener"><img src="assets/quora.svg"
+            alt="Quora"></a>
+        <a href="https://vero.co/swanieprincess" target="_blank" rel="noopener"><img src="assets/vero.svg"
+            alt="Vero"></a>
+        <a href="https://www.youtube.com/c/SwanMoon" target="_blank" rel="noopener"><img src="assets/youtube.svg"
+            alt="YouTube"></a>
+        <a href="mailto:swanmoon@gmail.com"><img src="assets/email.svg" alt="Email"></a>
+      </div>
+    </section>
+
+  </div>
+  <script>
+    document.querySelectorAll('.accordion').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var open = btn.nextElementSibling.classList.toggle('open');
+        btn.classList.toggle('active', open);
+        btn.setAttribute('aria-expanded', open);
+      });
+    });
+  </script>
+</body>
+
+</html>
