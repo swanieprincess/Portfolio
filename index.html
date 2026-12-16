@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&family=Sacramento&display=swap"
     rel="stylesheet">
-  <link rel="icon" href="assets/greyswan.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
 
   <style>
     /* Neon Swan theme — see theme/neon-swan.md */
@@ -215,6 +215,42 @@
       margin-bottom: 10px;
     }
 
+    .author-bio {
+      margin-top: 22px;
+    }
+
+    .author-bio p + p {
+      margin-top: 12px;
+    }
+
+    .bio-sign {
+      text-align: right;
+      color: var(--dodger-blue);
+    }
+
+    .book {
+      display: flex;
+      gap: 22px;
+      align-items: flex-start;
+    }
+
+    .book-cover {
+      width: 140px;
+      flex-shrink: 0;
+      border-top: 1px solid var(--rebecca-purple);
+      border-left: 1px solid var(--rebecca-purple);
+      border-bottom: 1px solid var(--aquamarine);
+      border-right: 1px solid var(--aquamarine);
+      box-shadow: var(--glow-icon);
+    }
+
+    @media (max-width: 560px) {
+      .book {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
     .li-line {
       display: flex;
       align-items: center;
@@ -236,7 +272,7 @@
 
     .badges {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
       gap: 22px 14px;
       margin: 18px 0 6px;
       padding: 0;
@@ -253,23 +289,23 @@
     }
 
     .badge {
-      width: 72px;
-      height: 72px;
-      margin: 0 auto 10px;
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 8px;
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
     .badge img {
-      width: 72px;
-      height: 72px;
+      width: 48px;
+      height: 48px;
       display: block;
     }
 
     .badge svg {
-      width: 72px;
-      height: 72px;
+      width: 48px;
+      height: 48px;
       filter: drop-shadow(0 0 6px var(--rebecca-purple));
       stroke: var(--aquamarine);
       fill: none;
@@ -473,7 +509,7 @@
   <div class="frame">
 
     <header>
-      <img class="logo" src="assets/greyswan.svg" alt="Swan Moon logo">
+      <img class="logo" src="assets/swan-logo.png" alt="Swan Moon logo">
       <h1>Swan Moon</h1>
       <p class="eyebrow">Product Management<span class="dot">·</span>Business Analysis<span
           class="dot">·</span>Digital Marketing</p>
@@ -481,6 +517,7 @@
         <a class="pill" href="#welcome">Welcome</a>
         <a class="pill" href="#skills">Skills</a>
         <a class="pill" href="#projects">Projects</a>
+        <a class="pill" href="#publications">Publications</a>
         <a class="pill" href="#experience">Experience</a>
         <a class="pill" href="#education">Education</a>
         <a class="pill" href="#contact">Contact</a>
@@ -613,6 +650,41 @@
             index pings</li>
           <li>Analytics &amp; ad pixel tracking for campaign reporting</li>
         </ul>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <div class="panel book">
+        <a href="https://www.amazon.com/gp/product/B0HNZWH19D" target="_blank" rel="noopener"><img class="book-cover"
+            src="assets/learning-dojo-animals-vol1.jpg" alt="Cover of The Learning Dojo: Animals, Volume 1"></a>
+        <div>
+          <h3><a href="https://www.amazon.com/gp/product/B0HNZWH19D" target="_blank" rel="noopener">The Learning Dojo: Animals, Volume 1</a></h3>
+          <p class="where">Independently published · October 2026 · Paperback, 34 pages · Ages 3–12</p>
+          <p>A children's coloring activity book: learn Korean, Japanese &amp; Hanja (traditional Chinese characters)
+            while you color.</p>
+          <ul>
+            <li>32 kawaii animals, each named in English, Korean, Japanese &amp; Hanja</li>
+            <li>Encourages creativity while building early multilingual reading &amp; writing across different
+              alphabets</li>
+          </ul>
+        </div>
+      </div>
+      <div class="panel author-bio">
+        <h3>About the Author</h3>
+        <p>I'm a U.S.-born Korean American millennial who grew up hearing Korean at home but became more American
+          every day at school. I could understand Korean, but my fluency never caught up.</p>
+        <p>Japanese is part of my life too. My parents were young when Japan occupied Korea, and I still say some
+          words in Japanese because that's how my dad said them. Chinese characters connect all three cultures, from
+          our newspapers to the meanings of our names.</p>
+        <p>These languages are part of my bloodline, so I made these books to help kids start reading and writing
+          them early, with kawaii baby animals to color along the way.</p>
+        <p class="callout">Even the series name is shared. Dojo, <span lang="ja">道場</span>, joins
+          <span lang="ja">道</span> (dō), "the way," the path of learning, with <span lang="ja">場</span> (jō),
+          "place." A dojo is where you walk the way through practice, skill, and mastery. In life we never stop
+          learning, and I'm still on that journey. These books are a first step on it, where kids learn a little more
+          every time they pick up a crayon.</p>
+        <p class="bio-sign">— Swan Moon</p>
       </div>
     </section>
 
