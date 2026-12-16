@@ -215,6 +215,29 @@
       margin-bottom: 10px;
     }
 
+    .book {
+      display: flex;
+      gap: 22px;
+      align-items: flex-start;
+    }
+
+    .book-cover {
+      width: 140px;
+      flex-shrink: 0;
+      border-top: 1px solid var(--rebecca-purple);
+      border-left: 1px solid var(--rebecca-purple);
+      border-bottom: 1px solid var(--aquamarine);
+      border-right: 1px solid var(--aquamarine);
+      box-shadow: var(--glow-icon);
+    }
+
+    @media (max-width: 560px) {
+      .book {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
     .li-line {
       display: flex;
       align-items: center;
@@ -481,6 +504,7 @@
         <a class="pill" href="#welcome">Welcome</a>
         <a class="pill" href="#skills">Skills</a>
         <a class="pill" href="#projects">Projects</a>
+        <a class="pill" href="#publications">Publications</a>
         <a class="pill" href="#experience">Experience</a>
         <a class="pill" href="#education">Education</a>
         <a class="pill" href="#contact">Contact</a>
@@ -613,6 +637,25 @@
             index pings</li>
           <li>Analytics &amp; ad pixel tracking for campaign reporting</li>
         </ul>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <div class="panel book">
+        <a href="https://a.co/d/0dRbCoZT" target="_blank" rel="noopener"><img class="book-cover"
+            src="assets/learning-dojo-animals-vol1.jpg" alt="Cover of The Learning Dojo: Animals, Volume 1"></a>
+        <div>
+          <h3><a href="https://a.co/d/0dRbCoZT" target="_blank" rel="noopener">The Learning Dojo: Animals, Volume 1</a></h3>
+          <p class="where">Independently published · October 2026 · Paperback, 34 pages · Ages 3–12</p>
+          <p>A children's coloring activity book: learn Korean, Japanese &amp; Hanja (traditional Chinese characters)
+            while you color.</p>
+          <ul>
+            <li>32 kawaii animals, each named in English, Korean, Japanese &amp; Hanja</li>
+            <li>Encourages creativity while building early multilingual reading &amp; writing across different
+              alphabets</li>
+          </ul>
+        </div>
       </div>
     </section>
 
