@@ -339,6 +339,45 @@
       left: 0;
     }
 
+    /* ---------- websites managed ---------- */
+    .sites {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 10px 18px;
+      margin-top: 14px;
+    }
+
+    .sites li {
+      padding-left: 0;
+      margin: 0;
+    }
+
+    .sites li::before {
+      content: none;
+    }
+
+    .sites a {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .sites img {
+      width: 120px;
+      height: 40px;
+      object-fit: contain;
+      object-position: left center;
+      flex-shrink: 0;
+    }
+
+    .sites img.tall {
+      height: 64px;
+    }
+
+    .sites span {
+      white-space: nowrap;
+    }
+
     /* ---------- experience ---------- */
     .job {
       padding: 20px 0;
@@ -535,14 +574,14 @@
           where you want to be in your respective industry... I can definitely get you closer to it. If you would
           like to promote your business, feel free to reach out!</p>
         <h3>Websites I've Managed</h3>
-        <ul>
-          <li><a href="https://www.hcbrands.com" target="_blank" rel="noopener">HC Brands</a></li>
-          <li><a href="https://www.simplystamps.com" target="_blank" rel="noopener">Simply Stamps</a></li>
-          <li><a href="https://www.customsigns.com" target="_blank" rel="noopener">Custom Signs</a></li>
-          <li><a href="https://www.nametagwizard.com" target="_blank" rel="noopener">Name Tag Wizard</a></li>
-          <li><a href="https://www.customstamps.com" target="_blank" rel="noopener">Custom Stamps</a></li>
-          <li><a href="https://904custom.com" target="_blank" rel="noopener">904 Custom</a></li>
-          <li><a href="https://degenzdojo.com" target="_blank" rel="noopener">DegenZDojo</a></li>
+        <ul class="sites">
+          <li><a href="https://www.hcbrands.com" target="_blank" rel="noopener"><img src="assets/sites/hcbrands.svg" alt="HC Brands logo" loading="lazy"><span>HC Brands</span></a></li>
+          <li><a href="https://www.simplystamps.com" target="_blank" rel="noopener"><img src="assets/sites/simplystamps.svg" alt="Simply Stamps logo" loading="lazy"><span>Simply Stamps</span></a></li>
+          <li><a href="https://www.customsigns.com" target="_blank" rel="noopener"><img src="assets/sites/customsigns.svg" alt="Custom Signs logo" loading="lazy"><span>Custom Signs</span></a></li>
+          <li><a href="https://www.nametagwizard.com" target="_blank" rel="noopener"><img src="assets/sites/nametagwizard.svg" alt="Name Tag Wizard logo" loading="lazy"><span>Name Tag Wizard</span></a></li>
+          <li><a href="https://www.customstamps.com" target="_blank" rel="noopener"><img src="assets/sites/simplystamps.svg" alt="Custom Stamps logo" loading="lazy"><span>Custom Stamps</span></a></li>
+          <li><a href="https://904custom.com" target="_blank" rel="noopener"><img src="assets/sites/904custom.svg" alt="904 Custom logo" loading="lazy"><span>904 Custom</span></a></li>
+          <li><a href="https://degenzdojo.com" target="_blank" rel="noopener"><img class="tall" src="assets/sites/degenzdojo.svg" alt="DegenZDojo logo" loading="lazy"><span>DegenZDojo</span></a></li>
         </ul>
       </div>
 
