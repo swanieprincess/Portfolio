@@ -339,6 +339,11 @@
       left: 0;
     }
 
+    .programs .badges {
+      grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+      margin: 12px 0 0;
+    }
+
     /* ---------- websites managed ---------- */
     .sites {
       display: grid;
@@ -642,60 +647,85 @@
 
     <section id="programs">
       <h2>Programs</h2>
-      <ul class="badges">
-        <li>
-          <div class="badge"><img src="assets/programs/magento.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Magento</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/microsoft-365.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Microsoft Office 365</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/google-workspace.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Google Workspace</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/airtable.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Airtable</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/mysql.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">MySQL</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/sql-server.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">SQL Server</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/adobe-acrobat.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Adobe Acrobat</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/inkscape.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Inkscape</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/coreldraw.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">CorelDRAW</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/spiceworks.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Spiceworks</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/claude.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Claude</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/gemini.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Gemini</p>
-        </li>
-        <li>
-          <div class="badge"><img src="assets/programs/exodus.svg" alt="" loading="lazy"></div>
-          <p class="badge-name">Exodus (Oracle)</p>
-        </li>
-      </ul>
+      <div class="skills programs">
+        <div class="panel">
+          <h3>Office &amp; Productivity</h3>
+          <ul class="badges">
+            <li>
+              <div class="badge"><img src="assets/programs/microsoft-365.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Microsoft Office 365</p>
+            </li>
+            <li>
+              <div class="badge"><img src="assets/programs/google-workspace.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Google Workspace</p>
+            </li>
+            <li>
+              <div class="badge"><img src="assets/programs/airtable.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Airtable</p>
+            </li>
+            <li>
+              <div class="badge"><img src="assets/programs/adobe-acrobat.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Adobe Acrobat</p>
+            </li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Ecommerce &amp; Databases</h3>
+          <ul class="badges">
+            <li>
+              <div class="badge"><img src="assets/programs/magento.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Magento</p>
+            </li>
+            <li>
+              <div class="badge"><img src="assets/programs/mysql.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">MySQL</p>
+            </li>
+            <li>
+              <div class="badge"><img src="assets/programs/sql-server.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">SQL Server</p>
+            </li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Design</h3>
+          <ul class="badges">
+            <li>
+              <div class="badge"><img src="assets/programs/inkscape.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Inkscape</p>
+            </li>
+            <li>
+              <div class="badge"><img src="assets/programs/coreldraw.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">CorelDRAW</p>
+            </li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Helpdesk &amp; Ticketing</h3>
+          <ul class="badges">
+            <li>
+              <div class="badge"><img src="assets/programs/spiceworks.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Spiceworks</p>
+            </li>
+            <li>
+              <div class="badge"><img src="assets/programs/exodus.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Exodus (Oracle)</p>
+            </li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>AI</h3>
+          <ul class="badges">
+            <li>
+              <div class="badge"><img src="assets/programs/claude.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Claude</p>
+            </li>
+            <li>
+              <div class="badge"><img src="assets/programs/gemini.svg" alt="" loading="lazy"></div>
+              <p class="badge-name">Gemini</p>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
     <section id="assessments">
       <h2>LinkedIn Skill Assessments</h2>
