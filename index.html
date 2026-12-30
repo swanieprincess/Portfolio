@@ -9,6 +9,8 @@
     content="Swan Moon, IT professional with international work experience and a focus in B2C & B2B product management, business analysis, digital marketing, SEO & ecommerce.">
   <meta name="keywords" content="SwaniePrincess, Swan Moon, Resume, Product Management, Business Analyst, SEO, Ecommerce">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://swanieprincess.github.io/Portfolio/">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
 
   <title>Swan Moon @SwaniePrincess</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -107,14 +109,25 @@
       white-space: nowrap;
     }
 
-    .eyebrow br.m {
+    .eyebrow br.m,
+    .eyebrow br.m2 {
       display: none;
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 480px) {
+      .eyebrow br.m2 {
+        display: inline;
+      }
+
+      .eyebrow .dm2 {
+        display: none;
+      }
+    }
+
+    @media (max-width: 820px) {
       .eyebrow {
         letter-spacing: .15em;
-        font-size: .7em;
+        font-size: .75em;
       }
 
       .eyebrow br.m {
@@ -260,12 +273,6 @@
       margin: 2px 6px 10px;
     }
 
-    #contact .accordion {
-      grid-column: 1 / -1;
-      justify-self: center;
-      width: calc(50% - 8px);
-    }
-
     @media (max-width: 480px) {
       .menu .accordion {
         font-size: .95em;
@@ -274,16 +281,106 @@
       }
     }
 
+    /* ---------- footer: contact form + socials ---------- */
+    footer {
+      margin-top: 40px;
+      padding-top: 26px;
+      border-top: solid .5px var(--rebecca-purple);
+      text-align: center;
+    }
+
+    footer > p {
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    .contact-form {
+      max-width: 620px;
+      margin: 22px auto 0;
+      display: grid;
+      gap: 14px;
+      text-align: left;
+    }
+
+    .contact-form .row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: 14px;
+    }
+
+    .contact-form label {
+      display: grid;
+      gap: 6px;
+      font-size: .85em;
+      color: var(--aquamarine);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      box-sizing: border-box;
+      background: var(--black);
+      color: var(--white);
+      font: inherit;
+      font-size: 16px;
+      padding: 10px 14px;
+      border: solid .5px;
+      border-color: var(--rebecca-purple) var(--aquamarine) var(--aquamarine) var(--rebecca-purple);
+      border-radius: 14px;
+      outline: none;
+      transition: box-shadow .4s;
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      box-shadow: var(--glow-box);
+    }
+
+    .contact-form .pill {
+      justify-self: center;
+      padding: 10px 40px;
+      font-size: 1em;
+      color: var(--aquamarine);
+    }
+
+    .form-note {
+      text-align: center;
+      font-size: .78em;
+      margin: 0;
+    }
+
+    footer .social {
+      margin-top: 30px;
+    }
+
+    .copy {
+      font-size: .78em;
+      margin-top: 22px;
+    }
+
+    .print-email {
+      display: none;
+    }
+
     /* ---------- skills ---------- */
     .skills {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
       gap: 18px;
     }
 
     h3 a,
     h3 a:visited {
       color: inherit;
+    }
+
+    h3 a {
+      display: inline-block;
+      padding: 6px 0;
     }
 
     #projects .where {
@@ -422,7 +519,7 @@
     /* ---------- websites managed ---------- */
     .sites {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
       gap: 10px 18px;
       margin-top: 14px;
     }
@@ -456,6 +553,16 @@
 
     .sites span {
       white-space: nowrap;
+    }
+
+    @media (max-width: 400px) {
+      .sites img {
+        width: 96px;
+      }
+
+      .sites span {
+        white-space: normal;
+      }
     }
 
     /* ---------- experience ---------- */
@@ -613,6 +720,14 @@
         display: block;
       }
 
+      .contact-form {
+        display: none;
+      }
+
+      .print-email {
+        display: block;
+      }
+
       .accordion {
         border: none;
         padding: 0;
@@ -629,7 +744,7 @@
     <header>
       <img class="logo" src="assets/swan-logo.png" alt="Swan Moon logo">
       <h1>Swan Moon</h1>
-      <p class="eyebrow"><span class="nw">Analyst</span><span class="dot">•</span><span class="nw">IT</span><span class="dot">•</span><span class="nw">QA</span><span class="dot">•</span><span class="nw">SEO</span><br class="m"><span class="dot dm">•</span><span class="nw">Product Development</span><span class="dot">•</span><span class="nw">Customer Support</span></p>
+      <p class="eyebrow"><span class="nw">Analyst</span><span class="dot">•</span><span class="nw">IT</span><span class="dot">•</span><span class="nw">QA</span><span class="dot">•</span><span class="nw">SEO</span><br class="m"><span class="dot dm">•</span><span class="nw">Product Development</span><br class="m2"><span class="dot dm2">•</span><span class="nw">Customer Support</span></p>
     </header>
 
     <section id="welcome">
@@ -700,6 +815,8 @@
               alt="Telegram"></a>
           <a href="https://discord.gg/tYuSsFZ9" target="_blank" rel="noopener"><img src="assets/discord.svg"
               alt="Discord"></a>
+          <a href="https://github.com/swanieprincess" target="_blank" rel="noopener"><img src="assets/github.svg"
+              alt="GitHub"></a>
           <a href="https://www.youtube.com/c/SwanMoon" target="_blank" rel="noopener"><img src="assets/youtube.svg"
               alt="YouTube"></a>
         </div>
@@ -1095,22 +1212,47 @@
         </ul>
       </div>
     </section>
-
-    <section id="contact" class="center">
-      <button class="pill accordion section-toggle" type="button" aria-expanded="false">Contact Me</button>
-      <div class="fold">
-        <p>If you would like to meet or for additional information on services or potential projects that could
-          benefit your business, then let's talk! Virtual teleconference appointments &amp; phone consultations are
-          available, &amp; it is always great to get to know someone in person, so live meetings are an option once
-          we've completed an initial assessment of project scope.</p>
-        <p>If you would like me to contact you at a preferred time or date, feel free to include some details via
-          email.</p>
-        <p>Thank you so much for your interest, can't wait to assist in your journey to achieving what you envision
-          for your business moving forward.</p>
-        <p style="margin-top: 18px;"><a class="pill" href="mailto:swanmoon@gmail.com">Email me</a></p>
-      </div>
-    </section>
     </div>
+
+    <footer id="contact">
+      <h2>Contact Me</h2>
+      <p>Let's talk about services or a project that could benefit your business. Virtual meetings, phone
+        consultations &amp; in-person meetings are all available. Send me a note below &amp; include a preferred time
+        if you'd like me to reach out.</p>
+      <form class="contact-form" id="contact-form">
+        <div class="row">
+          <label>Name<input id="cf-name" name="name" type="text" autocomplete="name" required></label>
+          <label>Email<input id="cf-email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <label>Message<textarea id="cf-message" name="message" rows="5" required></textarea></label>
+        <button class="pill" type="submit">Send</button>
+        <p class="form-note">Opens your email app with your message, addressed to swanmoon@gmail.com.</p>
+      </form>
+          <div class="social">
+            <a href="https://www.linkedin.com/in/SwanMoon" target="_blank" rel="noopener"><img src="assets/linkedin.svg"
+                alt="LinkedIn"></a>
+            <a href="https://www.facebook.com/swan.moon/" target="_blank" rel="noopener"><img src="assets/fb.svg"
+                alt="Facebook"></a>
+            <a href="https://www.quora.com/profile/Swan-Moon" target="_blank" rel="noopener"><img src="assets/quora.svg"
+                alt="Quora"></a>
+            <a href="https://www.instagram.com/swanieprincess/" target="_blank" rel="noopener"><img
+                src="assets/instagram.svg" alt="Instagram"></a>
+            <a href="https://x.com/swanieprincess" target="_blank" rel="noopener"><img src="assets/x.png"
+                alt="X"></a>
+            <a href="https://pin.it/7flfHZzSe" target="_blank" rel="noopener"><img
+                src="assets/pinterest.png" alt="Pinterest"></a>
+            <a href="https://t.me/SwaniePrincess" target="_blank" rel="noopener"><img src="assets/telegram.svg"
+                alt="Telegram"></a>
+            <a href="https://discord.gg/tYuSsFZ9" target="_blank" rel="noopener"><img src="assets/discord.svg"
+                alt="Discord"></a>
+            <a href="https://github.com/swanieprincess" target="_blank" rel="noopener"><img src="assets/github.svg"
+                alt="GitHub"></a>
+            <a href="https://www.youtube.com/c/SwanMoon" target="_blank" rel="noopener"><img src="assets/youtube.svg"
+                alt="YouTube"></a>
+          </div>
+      <p class="print-email">swanmoon@gmail.com</p>
+      <p class="copy">© Swan Moon · SwaniePrincess</p>
+    </footer>
 
   </div>
   <script>
@@ -1131,6 +1273,16 @@
     });
     openSection(location.hash.slice(1));
     window.addEventListener('hashchange', function () { openSection(location.hash.slice(1)); });
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('cf-name').value.trim();
+      var email = document.getElementById('cf-email').value.trim();
+      var msg = document.getElementById('cf-message').value.trim();
+      var subject = 'Portfolio inquiry from ' + name;
+      var body = msg + '\n\n' + name + '\n' + email;
+      window.location.href = 'mailto:swanmoon@gmail.com?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+    });
     window.addEventListener('beforeprint', function () {
       document.querySelectorAll('.fold').forEach(function (f) { f.classList.add('open'); });
     });
