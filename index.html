@@ -235,9 +235,43 @@
       margin-top: 30px;
     }
 
-    /* ---------- sections as drop-downs ---------- */
-    .section-toggle {
-      margin-top: 18px;
+    /* ---------- sections as drop-downs, buttons in 2 columns ---------- */
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-auto-flow: row dense;
+      gap: 14px 16px;
+      margin-top: 22px;
+    }
+
+    .menu > section {
+      display: contents;
+    }
+
+    .menu .accordion {
+      width: 100%;
+      margin: 0;
+      text-align: center;
+      padding: 10px 14px;
+    }
+
+    .menu .fold {
+      grid-column: 1 / -1;
+      margin: 2px 6px 10px;
+    }
+
+    #contact .accordion {
+      grid-column: 1 / -1;
+      justify-self: center;
+      width: calc(50% - 8px);
+    }
+
+    @media (max-width: 480px) {
+      .menu .accordion {
+        font-size: .95em;
+        padding: 10px 6px;
+        white-space: nowrap;
+      }
     }
 
     /* ---------- skills ---------- */
@@ -575,6 +609,10 @@
         padding: 0;
       }
 
+      .menu {
+        display: block;
+      }
+
       .accordion {
         border: none;
         padding: 0;
@@ -604,7 +642,10 @@
         worked on so anyone can learn more about me &amp; find out what really drives me.</p>
       <p>IT professional with international work experience &amp; focus in B2C &amp; B2B product management, bringing
         value through a diverse background &amp; strong analytical skill set.</p>
+    </section>
 
+    <div class="menu">
+    <section id="digital-marketing">
       <button class="pill accordion" type="button" aria-expanded="false">Digital Marketing</button>
       <div class="fold panel">
         <h3>Creating Captivating Content</h3>
@@ -626,7 +667,9 @@
           <li><a href="https://degenzdojo.com" target="_blank" rel="noopener"><img class="tall" src="assets/sites/degenzdojo.svg" alt="DegenZDojo logo" loading="lazy"><span>DegenZDojo</span></a></li>
         </ul>
       </div>
+    </section>
 
+    <section id="social-media">
       <button class="pill accordion" type="button" aria-expanded="false">Social Media</button>
       <div class="fold panel">
         <h3>Engagement ~ Following ~ Networking</h3>
@@ -1067,6 +1110,7 @@
         <p style="margin-top: 18px;"><a class="pill" href="mailto:swanmoon@gmail.com">Email me</a></p>
       </div>
     </section>
+    </div>
 
   </div>
   <script>
