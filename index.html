@@ -45,6 +45,7 @@
     }
 
     html {
+      scroll-padding-top: 16px;
       scroll-behavior: smooth;
     }
 
@@ -1256,11 +1257,29 @@
 
   </div>
   <script>
+    var smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function setOpen(btn, open) {
+      btn.nextElementSibling.classList.toggle('open', open);
+      btn.classList.toggle('active', open);
+      btn.setAttribute('aria-expanded', open);
+    }
     document.querySelectorAll('.accordion').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var open = btn.nextElementSibling.classList.toggle('open');
-        btn.classList.toggle('active', open);
-        btn.setAttribute('aria-expanded', open);
+        var fold = btn.nextElementSibling;
+        var open = !fold.classList.contains('open');
+        // one section open at a time, so a section never opens out of sight below another
+        if (open && btn.closest('.menu')) {
+          document.querySelectorAll('.menu .accordion.active').forEach(function (other) {
+            if (other !== btn) setOpen(other, false);
+          });
+        }
+        setOpen(btn, open);
+        if (open) {
+          var top = fold.getBoundingClientRect().top;
+          if (top < 0 || top > window.innerHeight * 0.6) {
+            btn.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+          }
+        }
       });
     });
     function openSection(id) {
